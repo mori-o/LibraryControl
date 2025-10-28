@@ -139,6 +139,7 @@ public class Main {
                     System.out.print("Enter path to file: ");
                     path = scanner.nextLine();
                     library.loadFromFile(path);
+                    break;
                 case "10":
                     System.exit(0);
                 default:

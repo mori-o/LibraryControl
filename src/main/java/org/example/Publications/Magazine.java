@@ -8,14 +8,6 @@ public class Magazine extends Publication {
         this.issueNumber = issueNumber;
     }
 
-    public String getIssueNumber() {
-        return issueNumber;
-    }
-
-    public void setIssueNumber(String issueNumber) {
-        this.issueNumber = issueNumber;
-    }
-
     @Override
     public String getInfo() {
         return getClass().getSimpleName() + ": \"" + title + "\" #" + issueNumber + " (" + year + ")";

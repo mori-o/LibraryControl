@@ -16,7 +16,6 @@ import java.util.Scanner;
 
 public class Library implements FileManager {
     private final List<Publication> publications = new ArrayList<>();
-    private FileManager fileManager;
 
     public void addPublication(Publication p) {
         publications.add(p);
@@ -116,6 +115,7 @@ public class Library implements FileManager {
             } catch (FileNotFoundException e) {
                 System.out.println("An error occurred: " + e.getMessage());
             }
+
         }
     }
 }
