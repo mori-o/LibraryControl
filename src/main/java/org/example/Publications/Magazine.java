@@ -1,7 +1,7 @@
 package org.example.Publications;
 
 public class Magazine extends Publication {
-    private String issueNumber;
+    private final String issueNumber;
 
     public Magazine(String title, String author, int year, String issueNumber) {
         super(title, author, year);
